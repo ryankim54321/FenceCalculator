@@ -1,0 +1,42 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad
+xcuserdata/
+*.xcworkspace
+!default.xcworkspace
+
+# Swift Package Manager
+.build/
+Packages/
+Package.pins
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+Thumb.db
+
+# VS Code
+.vscode/
+
+# Secrets (if any)
+*.pem
+*.p12
+*.key
+Secrets/
+
+# SVG source files (keep PNGs)
+Screenshots/*.svg
+Assets/*.svg
