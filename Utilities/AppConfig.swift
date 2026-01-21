@@ -26,7 +26,7 @@ enum AppConfig {
 
     // MARK: - StoreKit Product IDs
     enum ProductIDs {
-        static let monthlyPro = "com.ryankim.fencecalculator.pro.monthly"
+        static let monthlyPro = "com.ryankim.fencecalculator.pro.monthly.v2"
         static let lifetimePro = "com.ryankim.fencecalculator.pro.lifetime"
     }
 }

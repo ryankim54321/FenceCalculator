@@ -228,12 +228,8 @@ struct PaywallView: View {
         let productToPurchase = selectedPlanIndex == 0 ? monthlyProduct : lifetimeProduct
 
         guard let product = productToPurchase else {
-            // For testing without actual product
-            withAnimation {
-                isPro = true
-            }
-            HapticManager.shared.success()
-            dismiss()
+            // Products not loaded - don't dismiss, show error state
+            print("Product not available")
             return
         }
 
